@@ -1,0 +1,1 @@
+# buat_sayang_aku_ikiyyyy
